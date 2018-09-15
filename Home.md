@@ -5,6 +5,30 @@ Description:this command lists a total of 36 files in the computer and lists the
 
 Command :vdir -b
          This command C-style escapes for nongraphic characters.
+         ![vdir -b](https://github.com/Akshatahardekar/Unix-and-shell-programming-Assignment16CS33/blob/master/vdir-b.png)
+Description:This command prints the octal escapes for nongraphic characters like here there are graphic files
+hence no effect of this command is made.
+
+Command:vdir -B
+        This command does not list implied entries ending with ~
+        
+
+Description:
+
+
+Command:vdir -c
+        This command sort by and show time of last modification of file .
+                               with -l: show time and sort by name
+                               otherwise: sort by time, newest first
+
+Description:
+
+Command:vdir-C
+        This command lists the entries by columns
+                          --color :colorize the output.  
+
+Decription:
+
          
             
 
