@@ -11,16 +11,15 @@ hence no effect of this command is made.
 
 Command:vdir -B
         This command does not list implied entries ending with ~
-        
-
-Description:
-
+        ![vdir -B](https://github.com/Akshatahardekar/Unix-and-shell-programming-Assignment16CS33/blob/master/vdir%20-B.png)
+Description:Here this command does not list the the ~.butit lists all the other files which are pre existing or
+newly created.
 
 Command:vdir -c
         This command sort by and show time of last modification of file .
                                with -l: show time and sort by name
                                otherwise: sort by time, newest first
-
+       
 Description:
 
 Command:vdir-C
