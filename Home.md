@@ -25,9 +25,9 @@ on the basis of time and date created.
 
 Command:vdir-C
         This command lists the entries by columns
-                          --color :colorize the output.  
-       
-Decription:
+                          --color :colorize the output.
+        ![vdir-C](https://github.com/Akshatahardekar/Unix-and-shell-programming-Assignment16CS33/blob/master/vdir-C.png)  
+Decription:Here this command does not give a total number but it lists out the files in the form of columns.
 
          
             
