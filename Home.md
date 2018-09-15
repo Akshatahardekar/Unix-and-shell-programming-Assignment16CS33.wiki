@@ -19,13 +19,14 @@ Command:vdir -c
         This command sort by and show time of last modification of file .
                                with -l: show time and sort by name
                                otherwise: sort by time, newest first
-       
-Description:
+        ![vdir-c](https://github.com/Akshatahardekar/Unix-and-shell-programming-Assignment16CS33/blob/master/vdir%20-c.png)
+Description:This command lists total of 44 files and arranges them in ascending order of the files created 
+on the basis of time and date created.
 
 Command:vdir-C
         This command lists the entries by columns
                           --color :colorize the output.  
-
+       
 Decription:
 
          
